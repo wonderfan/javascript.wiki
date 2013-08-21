@@ -1,4 +1,4 @@
-Welcome to the RichJavaScript wiki!
+Welcome to the Rich JavaScript Wiki!
 
 The content of this repository:
 
